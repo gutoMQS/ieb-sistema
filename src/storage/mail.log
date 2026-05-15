@@ -1,0 +1,24 @@
+[2026-05-15 13:14:16]
+To: admin@ieb.local
+Subject: Recuperação de senha - Sistema IEB
+Olá, Administrador.
+
+Recebemos uma solicitação para redefinir sua senha no Sistema IEB.
+
+Acesse o link abaixo para criar uma nova senha. Ele expira em 1 hora:
+http://127.0.0.1:8080/index.php?page=redefinir_senha&token=9899146eaabfcd7ef1a2dd182670c9944a33b6060176169e4d65d992ddcff619
+
+Se você não solicitou esta recuperação, ignore este email.
+
+[2026-05-15 13:16:51]
+To: gustavo.peres@hotmail.com
+Subject: Recuperação de senha - Sistema IEB
+Olá, Gustavo Peres.
+
+Recebemos uma solicitação para redefinir sua senha no Sistema IEB.
+
+Acesse o link abaixo para criar uma nova senha. Ele expira em 1 hora:
+http://127.0.0.1:8080/index.php?page=redefinir_senha&token=d5cba8d27a58110ac468567d607dc059fd24481a3bdc22114c97c849742fff24
+
+Se você não solicitou esta recuperação, ignore este email.
+
